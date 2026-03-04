@@ -1,0 +1,9 @@
+# Core — no dependencies required for pacing.py and cli.py
+# Install extras for additional features:
+
+# Pretty terminal output (optional)
+rich>=13.0
+
+# Bulk CSV/Excel analysis (optional)
+pandas>=1.5
+openpyxl>=3.1

@@ -1,0 +1,40 @@
+# Python bytecode — compiled files Python generates automatically, not needed in the repo
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtual environments — if you use venv or conda locally, don't commit those
+.venv/
+venv/
+env/
+.env/
+
+# macOS system files
+.DS_Store
+.AppleDouble
+
+# Windows system files
+Thumbs.db
+desktop.ini
+
+# Editor / IDE config — keep these local, not everyone uses the same editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Generated output files — reports get regenerated, no need to track them
+pacing_report.xlsx
+*_report.xlsx
+*_output.xlsx
+
+# Any local test data you don't want pushed
+local_campaigns.csv
+local_campaigns.xlsx
+test_data/
+
+# Python packaging artifacts (if you ever turn this into a proper package)
+dist/
+build/
+*.egg-info/
